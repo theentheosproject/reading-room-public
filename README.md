@@ -5,11 +5,11 @@
 
 *Only the pages an owner of this home has chosen to share.*
 
-Set up as a gift by Christopher W ([@drasticstatic](https://github.com/drasticstatic)). Nothing here speaks for The Entheos Project yet.
+Set up by a friend ([drasticstatic](https://github.com/drasticstatic) on GitHub). Nothing here speaks for The Entheos Project, whose own site is <https://theentheosproject.com/>.
 
 [![Open the reading room](https://img.shields.io/badge/open-the_reading_room-0f6b96?style=flat-square)](https://theentheosproject.github.io/reading-room-public/)
 ![Kind](https://img.shields.io/badge/Kind-public_room-0b2a3a?style=flat-square)
-![Changed](https://img.shields.io/badge/Changed-2026--11--23-0c4f70?style=flat-square)
+![Changed](https://img.shields.io/badge/Changed-2026--12--22-0c4f70?style=flat-square)
 ![For](https://img.shields.io/badge/For-visitors-64748b?style=flat-square)
 
 <img src="assets/icons/map-pin.svg" width="16" height="16" alt=""> **You are here:** theentheosproject › `reading-room-public` · public, served by GitHub Pages from `main` · twin of `reading-room` (private): only the paths an owner lists arrive here
@@ -17,7 +17,7 @@ Set up as a gift by Christopher W ([@drasticstatic](https://github.com/drasticst
 ## <img src="assets/icons/compass.svg" width="24" height="24" alt=""> TL;DR
 
 1. <img src="assets/icons/eye.svg" width="16" height="16" alt=""> **Read it at [theentheosproject.github.io/reading-room-public](https://theentheosproject.github.io/reading-room-public/).** The front page lists every page that has been shared here, and shows the door to the members' room.
-2. <img src="assets/icons/circle-dashed.svg" width="16" height="16" alt=""> **Nothing has arrived yet** if this page and the front page are the only ones here. Nothing is listed, and nothing is waiting on anyone. theentheosproject is a place being kept: a foundation, and nothing more yet.
+2. <img src="assets/icons/circle-dashed.svg" width="16" height="16" alt=""> **Nothing has arrived yet** if this page and the front page are the only ones here. Nothing is listed, and nothing is waiting on anyone. His work is on [his own site](https://theentheosproject.com/).
 
 ## <img src="assets/icons/key-round.svg" width="24" height="24" alt=""> The members' room
 
@@ -56,4 +56,4 @@ A shared page is corrected in the private room it came from, and the next copy b
 front page or this `README.md`, open an [issue](../../issues) or a pull request against `main`; a person with the role
 merges it. Not on GitHub? One message to Christopher is enough.
 
-<sub>theentheosproject on GitHub · [profile](https://github.com/theentheosproject) · code MIT, words CC BY-SA 4.0 (`LICENSE`, `LICENSE-CONTENT`); the name on the door belongs to the person it is kept for. Icons: Lucide (ISC), see <code>assets/icons/LICENSE</code>. Kept by the drasticstatic lab.</sub>
+<sub>theentheosproject on GitHub · [profile](https://github.com/theentheosproject) · code MIT, words CC BY-SA 4.0 (`LICENSE`, `LICENSE-CONTENT`); his name is his, outside both. Icons: Lucide (ISC), see <code>assets/icons/LICENSE</code>. Kept by the drasticstatic lab.</sub>
