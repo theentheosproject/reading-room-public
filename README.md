@@ -5,7 +5,7 @@
 
 *Only the pages an owner of this home has chosen to share.*
 
-Set up by a friend ([drasticstatic](https://github.com/drasticstatic) on GitHub). Nothing here speaks for The Entheos Project, whose own site is <https://theentheosproject.com/>.
+Set up by a friend, Christopher ([drasticstatic](https://github.com/drasticstatic) on GitHub). Nothing here speaks for The Entheos Project, whose own site is <https://theentheosproject.com/>.
 
 [![Open the reading room](https://img.shields.io/badge/open-the_reading_room-0f6b96?style=flat-square)](https://theentheosproject.github.io/reading-room-public/)
 ![Kind](https://img.shields.io/badge/Kind-public_room-0b2a3a?style=flat-square)
